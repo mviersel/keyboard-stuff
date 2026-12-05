@@ -16,9 +16,6 @@
 - [shoedler54](https://github.com/shoedler/shoedler54)
 
 ## Online software
-
-[Keychron](https://launcher.keychron.com/)
-
-[Via](usevia.app)
-
-[Vial](vial.rocks)
+- [Keychron](https://launcher.keychron.com/)
+- [Via](usevia.app)
+- [Vial](vial.rocks)
