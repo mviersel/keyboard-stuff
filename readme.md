@@ -8,12 +8,12 @@
 7. Eave65
 8. Wooting 60 He V2 (split spacebar & tofu case)
 9. Silakka54 (custom build)
-8. Keychron K3 HE
-9. Badwings V2
+10. Keychron K3 HE
+11. Badwings V2
 
 ## Repo's
-[Foostan crkbd](https://github.com/foostan/crkbd)
-[shoedler54](https://github.com/shoedler/shoedler54)
+- [Foostan crkbd](https://github.com/foostan/crkbd)
+- [shoedler54](https://github.com/shoedler/shoedler54)
 
 ## Online software
 
