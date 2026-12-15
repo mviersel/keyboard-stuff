@@ -10,6 +10,7 @@
 9. Silakka54 (custom build)
 10. Keychron K3 HE
 11. Badwings V2
+12. [Bad temper](https://github.com/essFitt/Bad-Temper)
 
 ## Repo's
 - [Foostan crkbd](https://github.com/foostan/crkbd)
