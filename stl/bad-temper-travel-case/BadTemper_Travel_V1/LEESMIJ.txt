@@ -1,0 +1,76 @@
+BAD TEMPER – SANDWICH TRAVEL CASE V1
+===================================
+Prototype voor FDM, gebaseerd op Case.stl. Alle afmetingen zijn in mm.
+
+VOORAL BELANGRIJK
+De opgegeven keyboardhoogte van 24 cm is voor dit prototype geïnterpreteerd
+als 24 mm (2,4 cm) per compleet gemonteerde helft. De originele STL is
+122,012 x 93,602 x 5 mm. De twee helften zijn gespiegeld. Controleer de
+werkelijke gemonteerde hoogte vóór het printen van een volledige spacer.
+Met 24 mm per helft en 2 mm air gap is de totale hoogte van onderkant tot
+onderkant 50 mm. Bij een andere hoogte: spacer = 2 * keyboardhoogte + 2 - 10.
+De werkelijke keycapvorm en PCB zijn niet aanwezig in het STL-bestand.
+De nieuwe railcases behouden de oorspronkelijke binnenruimte: de losse
+PCB-fixatie van de bestaande case wordt door deze V1 niet opgelost.
+
+AFMETINGEN V1
+- Originele case: 122,012 x 93,602 x 5.
+- Nieuwe railcase: 127,012 x 93,602 x 5.
+- Rails: 5 mm externe uitsteking, 2,4 mm dik; afgeronde uiteinden.
+- Uitsparing bij aansluitingen blijft vrij; rails zijn buiten de PCB-cavity.
+- Buitenring: 138 x 105,6 x 2,6.
+- Tussenring: 138 x 105,6 x 40.
+- Gecombineerde framehelft: 138 x 105,6 x 22,6.
+- Nominale profielspeling buitenring: 1,2 mm per zijde.
+- Nominale profielspeling tussenring: 3 mm per zijde.
+- Beoogde speling tussen hoogste keycaps: 2 mm, te controleren.
+
+PRINTVOLGORDE
+1. Print End_A_fit_test.stl (dunne buitenring) en leg de bestaande,
+   volledig gemonteerde helft er voorzichtig in, keycaps eerst. Let op
+   overhangende keycaps, stekkers, wrijving en de contour. Niet forceren.
+   Als de keycaps niet vrij passeren, stop en vergroot de uitsparing.
+2. Print desgewenst Rail_fit_test.stl: kleine doorsnede van case met rail
+   en elastiekgroef. Controleer de grip en sterkte met een lichte band.
+3. Print beide nieuwe keyboardcases uit map 02, plat op de onderkant.
+   Zet de PCB's veilig vast in hun eigen cases voordat je ze vervoert.
+4. Kies ÉÉN van de twee configuraties:
+   A. Drie lagen: de twee buitenringen uit map 01 zijn identiek aan
+      Layer_1/Layer_3 uit map 03. Print dus alleen de spacer extra als
+      beide pasvormringen goed zijn. Houd de ringen bij elkaar met
+      schilderstape of tijdelijke bevestiging bij de eerste montage.
+   B. Twee delen: print beide STL's uit map 04. De buitenring is bij
+      elk van deze modellen met een halve spacer samengevoegd. Leg de
+      dunne buitenring op het bed; de uitsparing voor het bandje geeft
+      een kleine lokale brug. Controleer de slicer-preview.
+5. Keer de gespiegelde helft en gespiegelde buitenring om, zodat de
+   keycaps naar elkaar wijzen en de contouren van beide helften uitlijnen.
+   De rails rusten op de buitenringen; de onderkanten blijven zichtbaar.
+   Verbind de tegenoverliggende rails met een smal elastiekje per kant,
+   via de zijuitsparingen. Begin met weinig spanning. Controleer dat
+   de keycaps elkaar en het frame niet raken, ook onder lichte druk.
+   Bij verschuiven van de losse framehelften eerst tijdelijk tape gebruiken.
+   De service- en pasvormtest moet slagen voordat je het toetsenbord
+   onbeschermd in een tas vervoert.
+
+PRINTINSTELLINGEN (startpunt, geen getest materiaalprofiel)
+0,4 mm nozzle; 0,2 mm laaghoogte; 3-4 wanden; 4-5 top/bottom layers;
+15-20% infill. Plaats STL's zoals opgeslagen plat op het bed. PETG voor
+de railcases is een goede eerste optie wegens de minder brosse rails;
+PLA is bruikbaar voor de geometrische pasvormtest. Niet hard aan de
+elastiekjes trekken. Let op lokale bruggen in optie B.
+
+BRONBESTANDEN
+Open BadTemper_V1.scad met profile.scad en Case_original.stl in dezelfde
+map. Selecteer het gewenste onderdeel via 'part'. Pas keyboard_height
+aan als de hoogste keycap anders uitkomt dan 24 mm. De bron laat ook
+opening_clearance, middle_clearance, en keycap_gap aanpassen.
+Render met F6 en exporteer als STL. De meegeleverde B-STL's zijn exact
+gespiegeld uit de finale A-meshes. Het bronbestand biedt dezelfde spiegeloptie.
+
+VALIDATIE
+Alle geëxporteerde STL-meshes: gesloten, één verbonden component,
+positief volume, geen gedegenereerde driehoeken na export.
+CAD-intersectie van frame en originele casegeometrie plus rails:
+geen volume-overlap in nominale geplaatste positie.
+Geen fysieke print, geen test van keycaps/PCB/transport uitgevoerd.
